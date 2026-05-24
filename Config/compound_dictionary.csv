@@ -1,0 +1,9 @@
+Short,Full_Name,Functional_Groups,Saturation,Electrophilic,Notes
+AST,Astaxanthin,"Ketone; Hydroxyl; Polyene",Highly_Unsaturated,Low,"Strong antioxidant carotenoid"
+CAR,Carvone,"Ketone; Alkene","α,β-unsaturated","Moderate-High","Conjugated ketone"
+LIM,Limonene,Alkene,Unsaturated,No,"Highly lipophilic; membrane interaction"
+MEN,Menthone,Ketone,Saturated,Moderate,"No α,β-unsaturation"
+NER,Nerolidol,"Alcohol; Multiple_Alkenes",Polyunsaturated,Low,"Highly lipophilic sesquiterpene"
+PAC,Perillic Acid,"Carboxylic_Acid; Alkene",Unsaturated,Low,"More polar derivative"
+PAH,Perillaldehyde,"Aldehyde; Alkene","α,β-unsaturated",High,"Potential Michael acceptor"
+POH,Perillyl Alcohol,"Alcohol; Alkene",Unsaturated,Low,"Lower electrophilicity"

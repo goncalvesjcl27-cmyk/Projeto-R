@@ -1,0 +1,5 @@
+"Date","Compound","Concentration","Mean_Viability","SD","SEM","Experiment_ID"
+"2026-04-29","astaxanthin",NA,95.406,0.958,0.677,"PAH_4T1_24h_20260429_MTT"
+"2026-04-29","astaxanthin",0,100,2.343,1.657,"PAH_4T1_24h_20260429_MTT"
+"2026-04-29","astaxanthin",15,87.726,2.875,2.033,"PAH_4T1_24h_20260429_MTT"
+"2026-04-29","astaxanthin",25,84.638,7.241,5.12,"PAH_4T1_24h_20260429_MTT"
