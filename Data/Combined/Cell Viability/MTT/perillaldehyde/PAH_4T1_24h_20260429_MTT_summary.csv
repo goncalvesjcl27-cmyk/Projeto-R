@@ -1,0 +1,7 @@
+"Date","Compound","Concentration","Mean_Viability","SD","SEM","Experiment_ID"
+"2026-04-29","perillaldehyde",NA,95.406,0.958,0.677,"PAH_4T1_24h_20260429_MTT"
+"2026-04-29","perillaldehyde",0,100,2.343,1.657,"PAH_4T1_24h_20260429_MTT"
+"2026-04-29","perillaldehyde",50,94.654,9.477,6.701,"PAH_4T1_24h_20260429_MTT"
+"2026-04-29","perillaldehyde",200,94.352,2.237,1.582,"PAH_4T1_24h_20260429_MTT"
+"2026-04-29","perillaldehyde",500,49.021,2.875,2.033,"PAH_4T1_24h_20260429_MTT"
+"2026-04-29","perillaldehyde",1000,12.048,2.555,1.807,"PAH_4T1_24h_20260429_MTT"

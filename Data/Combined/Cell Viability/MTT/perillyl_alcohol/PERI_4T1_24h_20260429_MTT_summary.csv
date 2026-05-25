@@ -1,0 +1,7 @@
+"Date","Compound","Concentration","Mean_Viability","SD","SEM","Experiment_ID"
+"2026-04-29","perillyl_alcohol",NA,95.406,0.958,0.677,"PERI_4T1_24h_20260429_MTT"
+"2026-04-29","perillyl_alcohol",0,100,2.343,1.657,"PERI_4T1_24h_20260429_MTT"
+"2026-04-29","perillyl_alcohol",50,100,15.334,10.843,"PERI_4T1_24h_20260429_MTT"
+"2026-04-29","perillyl_alcohol",200,80.874,2.343,1.657,"PERI_4T1_24h_20260429_MTT"
+"2026-04-29","perillyl_alcohol",500,68.976,2.555,1.807,"PERI_4T1_24h_20260429_MTT"
+"2026-04-29","perillyl_alcohol",1000,21.762,4.579,3.238,"PERI_4T1_24h_20260429_MTT"

@@ -1,0 +1,5 @@
+Code,Meaning
+PASS,Válido
+WARNING,Usar cautela
+FAIL,Excluir
+PARTIAL,Parcialmente utilizável

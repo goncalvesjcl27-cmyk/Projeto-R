@@ -1,0 +1,7 @@
+"Date","Compound","Concentration","Mean_Viability","SD","SEM","Experiment_ID"
+"2026-04-29","perillic_acid",NA,95.406,0.958,0.677,"PAC_4T1_24h_20260429_MTT"
+"2026-04-29","perillic_acid",0,100,2.343,1.657,"PAC_4T1_24h_20260429_MTT"
+"2026-04-29","perillic_acid",50,91.717,3.195,2.259,"PAC_4T1_24h_20260429_MTT"
+"2026-04-29","perillic_acid",200,99.774,12.673,8.961,"PAC_4T1_24h_20260429_MTT"
+"2026-04-29","perillic_acid",500,73.946,2.555,1.807,"PAC_4T1_24h_20260429_MTT"
+"2026-04-29","perillic_acid",1000,74.247,6.603,4.669,"PAC_4T1_24h_20260429_MTT"

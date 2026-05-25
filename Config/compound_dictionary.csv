@@ -4,6 +4,6 @@ CAR,Carvone,"Ketone; Alkene","α,β-unsaturated","Moderate-High","Conjugated ket
 LIM,Limonene,Alkene,Unsaturated,No,"Highly lipophilic; membrane interaction"
 MEN,Menthone,Ketone,Saturated,Moderate,"No α,β-unsaturation"
 NER,Nerolidol,"Alcohol; Multiple_Alkenes",Polyunsaturated,Low,"Highly lipophilic sesquiterpene"
-PAC,Perillic Acid,"Carboxylic_Acid; Alkene",Unsaturated,Low,"More polar derivative"
+PAC,Perillic_Acid,"Carboxylic_Acid; Alkene",Unsaturated,Low,"More polar derivative"
 PAH,Perillaldehyde,"Aldehyde; Alkene","α,β-unsaturated",High,"Potential Michael acceptor"
-POH,Perillyl Alcohol,"Alcohol; Alkene",Unsaturated,Low,"Lower electrophilicity"
+POH,Perillyl_Alcohol,"Alcohol; Alkene",Unsaturated,Low,"Lower electrophilicity"

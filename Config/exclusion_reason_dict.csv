@@ -1,0 +1,15 @@
+Code,Meaning,Type
+CONTAMINATION,Contaminação,Técnico
+EDGE_EFFECT,Efeito de borda,Técnico
+EVAPORATION,Evaporação,Técnico
+PRECIPITATION,Precipitação,Técnico
+SEAL_FAILURE,Vedação ruim,Técnico
+LOW_SIGNAL,Sinal baixo,Técnico
+SATURATION,Saturou,Técnico
+HIGH_VARIANCE,Alta variabilidade,Técnico
+CELL_OVERGROWTH,Superconfluência,Técnico
+LOW_CONFLUENCE,Baixa confluência,Técnico
+NO_RESPONSE,Sem resposta,Biológico
+NO_BOTTOM,Sem atingir bottom,Biológico
+NON_MONOTONIC,Curva estranha,Biológico
+VEHICLE_EFFECT,Efeito do DMSO,Biológico
