@@ -7,7 +7,7 @@ source(here::here("Common", "helpers.R"))
 source(here::here("Functions", "MTT_functions.R"))
 
 # 2. Definir o arquivo (o composto será extraído automaticamente)
-file_name <- "perillic_acid_mtt_2026_05_08.csv"
+file_name <- "limonene_mtt_2026_05_29.csv"
 compound <- sub("_mtt.*", "", file_name) # extrai nome do composto
 
 # 3. Ler dados brutos
@@ -50,7 +50,6 @@ df <- df |>
     replicate = Replicate, od = OD, Experiment_ID = Experiment_ID
   ) |>
   mutate(treatment = trimws(as.character(treatment)))
-
 # 5. Pipeline
 df <- df |>
   rename(Treatment = treatment, OD = od) |>

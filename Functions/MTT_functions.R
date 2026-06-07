@@ -7,14 +7,30 @@ correct_blank <- function(df,
                           br_label = "Blank",
                           trat_col = "Treatment",
                           abs_col = "OD") {
+  df <- df |>
+    mutate(
+      OD_num = suppressWarnings(as.numeric(.data[[abs_col]]))
+    )
+
   blank_mean <- df |>
     filter(.data[[trat_col]] == br_label) |>
-    pull(.data[[abs_col]]) |>
+    pull(OD_num) |>
     mean(na.rm = TRUE)
 
   df |>
-    mutate(OD_corrected := .data[[abs_col]] - blank_mean) |> # nolint
-    mutate(OD_corrected := ifelse(OD_corrected < 0, 0, OD_corrected)) # nolint
+    mutate(
+      OD_corrected = ifelse(
+        is.na(OD_num),
+        0,
+        OD_num - blank_mean
+      ),
+      OD_corrected = ifelse(
+        OD_corrected < 0,
+        0,
+        OD_corrected
+      )
+    ) |>
+    select(-OD_num)
 }
 
 # ============================================================
