@@ -13,3 +13,4 @@ NO_RESPONSE,Sem resposta,Biológico
 NO_BOTTOM,Sem atingir bottom,Biológico
 NON_MONOTONIC,Curva estranha,Biológico
 VEHICLE_EFFECT,Efeito do DMSO,Biológico
+INCOMPLETE_DESIGN,Delineamento incompleto,Técnico

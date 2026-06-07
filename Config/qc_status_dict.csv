@@ -3,3 +3,4 @@ PASS,Válido
 WARNING,Usar cautela
 FAIL,Excluir
 PARTIAL,Parcialmente utilizável
+PENDING,Pendente - aguardando confirmação
